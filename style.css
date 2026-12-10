@@ -1,0 +1,197 @@
+body{
+    background-color: whitesmoke;
+}
+.vip{
+    background-color: rgb(15, 48, 91);
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    border-radius: 10px 10px 10px 10px;
+}
+.vip h1{
+    color:white;
+    font-size: 50px;
+}
+.vip h4{
+    color:rgb(90, 124, 175);
+    
+}
+.text{
+    background-color: rgba(255, 255, 255, 0.089);
+    width: 10%;
+    display: inline-block;
+    color: white;
+    font-size:10px;
+    margin-bottom:  20px ;
+    border-radius:50px 50px 50px 50px ;
+    border: solid rgba(128, 128, 128, 0.458)  1px;
+}
+.tst{
+    background-color:white;
+    color:black;
+    width: 50%;
+    margin: auto;
+    border-radius: 10px 10px 10px 10px;  
+}
+.tst h3{
+    color: rgb(15, 48, 91);
+    padding-left: 20px;
+}
+.tst hr{
+    background-color: rgb(15, 48, 91);
+    margin: 0px 20px 0px 20px;
+}
+.tt img{
+    border-radius: 50%;
+    width: 100px;
+    
+}
+.tt p{
+    font-size: 16px;
+    
+}
+.tt span{
+color: rgb(21, 60, 123);
+}
+.tt{
+    display: inline-block;
+}
+.ww {
+    background-color: rgb(48, 95, 157);
+    color: white;
+    text-align:left; 
+    border-radius: 10px 10px 10px 10px;   
+}
+.amm{
+    width: 50%;
+    background-color: white;
+    margin: auto;
+    border-radius:10px 10px 10px 10px ;
+}
+.amm h3{
+    color: rgb(15, 48, 91);
+    padding-left: 20px ;
+}
+.amm hr{
+    background-color: rgb(15, 48, 91);
+    margin:0px 20px 0px 20px;
+}
+.mma span{
+    color: rgb(21, 60, 123);
+}
+.mma h4{
+    color: rgb(15, 48, 91);
+    padding-left: 20px;
+    margin: 0px 20px 0px 20px;
+}
+.amm p{
+    margin: 0px 20px 0px 20px ;
+}
+.mma{
+    background-color: rgba(0, 115, 255, 0.066);
+    margin:0px 20px 0px 20px;
+    width: 17%;
+    border-radius: 5px 5px 5px 5px ;
+    display: inline-block;
+    padding-right: 30px ;
+    padding-bottom: 30px;
+    font-size: 15px;
+    
+}
+.mma{
+    display: inline-block; 
+}
+.zz{
+    width: 50%;
+    margin: auto;
+    border-radius: 10px 10px 10px;
+    background-color: white;
+}
+.zz span{
+color:rgb(21, 60, 123)
+}
+.zz hr{
+    background-color: rgb(21, 60, 123);
+    margin:0px 20px 0px 20px  ;
+}
+.zz h3{
+    margin:0px 20px 0px 20px  ;
+}
+.smart img{
+width: 75px;
+border-radius:5px 5px 5px 5px  ;
+margin-bottom: 15px;
+margin-left: 15px;
+margin-bottom: 30px;
+
+}
+.smart p{
+    margin-left: 15px;
+font-size: 14px;
+}
+
+.smart{
+    
+    display: inline-block;
+    
+}
+.box img{
+    width: 75px;
+    border-radius: 5px 5px 5px 5px ;
+    margin-bottom: 45px;
+    margin-left:15px ;
+    
+
+}
+.box p{
+    margin-left: 15px;
+    font-size: 16px;
+}
+.box{
+    display: inline-block;
+    
+}
+.modern{
+    background-color:rgb(15, 48, 123) ;
+    width: 50%;
+    margin: auto;
+    color:white;
+    border-radius: 10px 10px 10px 10px ;
+    
+}
+.modern hr{
+    margin: 0px 20px 0px 20px;
+}
+.modern h4{
+    margin: 0px 20px 0px 20px;
+}
+.old{
+    margin: 0px 20px 0px 20px;
+}
+.ss{
+    background-color: rgba(255, 255, 255, 0.147);
+    margin: 0px 20px 0px 20px;
+    width: 20%;
+    border-radius: 3px 3px 3px 3px ;
+    text-align: center;
+    display: inline-block;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    font-size: 10px;
+}
+.pp{
+    background-color: rgb(6, 6, 43);
+    color:white;
+    text-align: center;
+    width: 50%;
+    margin: auto;
+    padding:10px ;
+    border-radius:3px 3px 3px 3px  ;
+}
+.pp span{
+    color: rgb(33, 93, 122);;
+}
+.pp hr{
+    background-color: rgb(21, 60, 123);
+}
+
